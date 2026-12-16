@@ -29,9 +29,7 @@ This is my first mini project using all three core frontend technologies. I buil
 
 ## 🌐 Live Demo
 
-[Click here to play Tic Tac Toe](#)
-
-*Live demo coming soon!*
+[Click here to play Tic Tac Toe](https://mrinal22307.github.io/Tic-Tac-Toe/)
 
 ## 👨‍💻 Author
 
